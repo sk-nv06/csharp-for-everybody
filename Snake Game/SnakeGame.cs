@@ -98,8 +98,8 @@ namespace SnakeGame
             food.Y = rand.Next(pictureBox1.Height / 10);
             while (snake.Contains(food))
             {
-                food.X = rand.Next(pictureBox1.Width / 10);
-                food.Y = rand.Next(pictureBox1.Height / 10);
+                food.X = rand.Next(pictureBox1.Width / 10),
+                food.Y = rand.Next(pictureBox1.Height / 10),
             }
         }
     }
